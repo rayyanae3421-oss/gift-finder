@@ -1,0 +1,1640 @@
+[
+  {
+    "name": "Mini Cricket Set for Kids",
+    "price": 1100,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "A soft-ball starter set for young cricket fans."
+  },
+  {
+    "name": "Tennis Cricket Bat",
+    "price": 2800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "A strong hard-tennis bat for street and ground matches."
+  },
+  {
+    "name": "Cricket Batting Gloves",
+    "price": 1900,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Extra grip and protection during batting practice."
+  },
+  {
+    "name": "Cricket Team Jersey",
+    "price": 1600,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Wear your favourite team colours on match day."
+  },
+  {
+    "name": "Cricket Ball Pack (3)",
+    "price": 700,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "cricket",
+    "reason": "Practice balls for daily net sessions."
+  },
+  {
+    "name": "Cricket Wristbands",
+    "price": 500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "cricket",
+    "reason": "Absorbs sweat during long summer games."
+  },
+  {
+    "name": "Pink Cricket Bat",
+    "price": 2400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "cricket",
+    "reason": "A lightweight bat for girls who love the game."
+  },
+  {
+    "name": "Cricket Kit Bag",
+    "price": 3200,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Keeps the bat, pads and gloves in one place."
+  },
+  {
+    "name": "Cricket Helmet",
+    "price": 4500,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Good protection for facing faster bowlers."
+  },
+  {
+    "name": "Cricket Sticker Album",
+    "price": 350,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Fun stickers of famous players for young fans."
+  },
+  {
+    "name": "Cricket Water Bottle",
+    "price": 800,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Keeps drinks cool during hot afternoon matches."
+  },
+  {
+    "name": "Cricket Cap",
+    "price": 600,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "A comfy cap for sunny days on the field."
+  },
+  {
+    "name": "Girls Cricket Jersey",
+    "price": 1500,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "cricket",
+    "reason": "A comfortable jersey made for young girl cricketers."
+  },
+  {
+    "name": "Cricket Toy Bat & Ball",
+    "price": 500,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "boy",
+    "interest": "cricket",
+    "reason": "A soft toy set for a child's first cricket game."
+  },
+  {
+    "name": "Cricket Colouring Book",
+    "price": 350,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "cricket",
+    "reason": "Cricket pictures to colour for young fans."
+  },
+  {
+    "name": "PUBG Controller Grip",
+    "price": 850,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Better grip and aim in mobile shooting games."
+  },
+  {
+    "name": "Mobile Gamepad",
+    "price": 2200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Makes mobile gaming feel like a real console."
+  },
+  {
+    "name": "Wireless Gaming Mouse",
+    "price": 2500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Smooth, lag-free clicks for fast-paced games."
+  },
+  {
+    "name": "RGB Gaming Headset",
+    "price": 3000,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Clear sound and a cool light-up look."
+  },
+  {
+    "name": "Large Gaming Mouse Pad",
+    "price": 1200,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Plenty of space for quick mouse movement."
+  },
+  {
+    "name": "Retro Handheld Console",
+    "price": 2800,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Hundreds of classic games in one pocket device."
+  },
+  {
+    "name": "Gaming Keychain Set",
+    "price": 450,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gaming",
+    "reason": "Small gaming charms for a backpack or keys."
+  },
+  {
+    "name": "Superhero Gaming Posters",
+    "price": 600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gaming",
+    "reason": "Bright wall art for a gaming corner."
+  },
+  {
+    "name": "Pastel Controller Skin",
+    "price": 900,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "gaming",
+    "reason": "A cute pastel cover for a favourite controller."
+  },
+  {
+    "name": "Mini TV Gaming Console",
+    "price": 5500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Plug-and-play games for the whole family."
+  },
+  {
+    "name": "Gaming Sticker Pack",
+    "price": 350,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Laptop and console stickers for young players."
+  },
+  {
+    "name": "Cable Organiser Clip Set",
+    "price": 500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Keeps controller and charging cables tidy."
+  },
+  {
+    "name": "Snakes & Ladders Board Game",
+    "price": 600,
+    "minAge": 3,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "A classic family game for rainy days."
+  },
+  {
+    "name": "Memory Card Game",
+    "price": 450,
+    "minAge": 3,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "A simple matching game that builds memory."
+  },
+  {
+    "name": "Wooden Puzzle Game",
+    "price": 700,
+    "minAge": 3,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Colourful pieces for little problem solvers."
+  },
+  {
+    "name": "Dominoes Set",
+    "price": 500,
+    "minAge": 3,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "A timeless game for the whole family."
+  },
+  {
+    "name": "Ludo Board Game",
+    "price": 550,
+    "minAge": 3,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Pakistan's favourite board game for game nights."
+  },
+  {
+    "name": "Kids Toy Laptop",
+    "price": 1500,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "gaming",
+    "reason": "Pretend play with letters, numbers and sounds."
+  },
+  {
+    "name": "Cute Chef Apron",
+    "price": 800,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Keeps clothes clean while baking or cooking."
+  },
+  {
+    "name": "Silicone Cake Moulds",
+    "price": 1200,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Easy-release moulds for cupcakes and small cakes."
+  },
+  {
+    "name": "Pakistani Recipe Book",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Simple desi recipes for new home cooks."
+  },
+  {
+    "name": "Baking Set",
+    "price": 1800,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Whisk, spatula and moulds in one starter kit."
+  },
+  {
+    "name": "Cookie Cutter Set",
+    "price": 600,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "cooking",
+    "reason": "Fun shapes for making cookies together."
+  },
+  {
+    "name": "Kids Cooking Set",
+    "price": 1000,
+    "minAge": 4,
+    "maxAge": 9,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Safe, child-sized tools for pretend play."
+  },
+  {
+    "name": "Cute Cupcake Kit",
+    "price": 700,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "cooking",
+    "reason": "Sprinkles and toppers for pretty cupcakes."
+  },
+  {
+    "name": "Chef Knife Set",
+    "price": 2500,
+    "minAge": 16,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Sharp everyday knives for serious cooking."
+  },
+  {
+    "name": "Hand Blender",
+    "price": 3200,
+    "minAge": 16,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Quick blending for soups, shakes and chutneys."
+  },
+  {
+    "name": "BBQ Tool Set",
+    "price": 2800,
+    "minAge": 16,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "cooking",
+    "reason": "Grill tools for weekend family barbecues."
+  },
+  {
+    "name": "Cupcake Decorating Kit",
+    "price": 950,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "cooking",
+    "reason": "Piping bags and tips for bakery-style icing."
+  },
+  {
+    "name": "Chef Hat",
+    "price": 400,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "A cute hat for pretend cooking and baking."
+  },
+  {
+    "name": "Toy Kitchen Utensils",
+    "price": 500,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Child-safe utensils for play kitchen fun."
+  },
+  {
+    "name": "Wooden Fruit Cutting Toy",
+    "price": 900,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "cooking",
+    "reason": "Pretend slicing fun with velcro fruit pieces."
+  },
+  {
+    "name": "Kids Story Book Bundle",
+    "price": 900,
+    "minAge": 4,
+    "maxAge": 10,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Colourful stories that make bedtime fun."
+  },
+  {
+    "name": "Puzzle & Brain Games Book",
+    "price": 600,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Word searches and puzzles for quiet time."
+  },
+  {
+    "name": "Sketch & Doodle Journal",
+    "price": 800,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Blank pages for drawings, notes and ideas."
+  },
+  {
+    "name": "Bedtime Stories Book",
+    "price": 700,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Short stories for a calm end to the day."
+  },
+  {
+    "name": "Book Reading Lamp",
+    "price": 1400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "A clip-on light for reading at night."
+  },
+  {
+    "name": "Best-Selling Urdu Novel",
+    "price": 1200,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "A popular page-turner for older readers."
+  },
+  {
+    "name": "Motivational Book",
+    "price": 1000,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Short lessons to build confidence and focus."
+  },
+  {
+    "name": "Diary with Lock",
+    "price": 700,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "books",
+    "reason": "A private place for thoughts and secrets."
+  },
+  {
+    "name": "World Cup Cricket Book",
+    "price": 1100,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "books",
+    "reason": "Stories and stats from cricket's biggest stage."
+  },
+  {
+    "name": "Luxury Pen Set",
+    "price": 1500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "books",
+    "reason": "Smooth-writing pens for school or journaling."
+  },
+  {
+    "name": "Animal Sticker Book",
+    "price": 500,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Hundreds of animal stickers for creative play."
+  },
+  {
+    "name": "My First Picture Book",
+    "price": 500,
+    "minAge": 2,
+    "maxAge": 6,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Big, bright pictures for early learning."
+  },
+  {
+    "name": "Nursery Rhymes Book",
+    "price": 550,
+    "minAge": 2,
+    "maxAge": 6,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Classic rhymes to read and sing together."
+  },
+  {
+    "name": "Touch & Feel Animal Book",
+    "price": 600,
+    "minAge": 2,
+    "maxAge": 6,
+    "gender": "any",
+    "interest": "books",
+    "reason": "Textured pages that little hands will love."
+  },
+  {
+    "name": "Alphabet Board Book",
+    "price": 450,
+    "minAge": 2,
+    "maxAge": 6,
+    "gender": "any",
+    "interest": "books",
+    "reason": "A sturdy first alphabet book for toddlers."
+  },
+  {
+    "name": "Goodnight Story Book",
+    "price": 500,
+    "minAge": 2,
+    "maxAge": 6,
+    "gender": "any",
+    "interest": "books",
+    "reason": "A gentle story for winding down at bedtime."
+  },
+  {
+    "name": "Kids Watch",
+    "price": 1000,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "A colourful first watch that is easy to read."
+  },
+  {
+    "name": "Stylish Wristwatch",
+    "price": 2500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "A smart everyday watch for school or outings."
+  },
+  {
+    "name": "White Sneakers",
+    "price": 3500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "Clean, comfy shoes that match everything."
+  },
+  {
+    "name": "Hoodie",
+    "price": 2200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "A warm, casual hoodie for cooler evenings."
+  },
+  {
+    "name": "Fashion Backpack",
+    "price": 1800,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "Roomy and trendy for school or day trips."
+  },
+  {
+    "name": "Aviator Sunglasses",
+    "price": 1200,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "Classic shades for sunny days out."
+  },
+  {
+    "name": "Baseball Cap",
+    "price": 700,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "fashion",
+    "reason": "A simple cap for casual everyday wear."
+  },
+  {
+    "name": "Leather Wallet",
+    "price": 1200,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "fashion",
+    "reason": "A neat wallet for cards and pocket money."
+  },
+  {
+    "name": "Leather Handbag",
+    "price": 3000,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "A practical handbag with a stylish finish."
+  },
+  {
+    "name": "Printed Scarf",
+    "price": 900,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "A soft scarf that adds colour to any outfit."
+  },
+  {
+    "name": "Charm Bracelet",
+    "price": 1500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "A dainty bracelet for a special occasion."
+  },
+  {
+    "name": "Hair Accessory Set",
+    "price": 600,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "Clips and bands for quick, cute hairstyles."
+  },
+  {
+    "name": "Fashion Socks Pack",
+    "price": 500,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "fashion",
+    "reason": "Fun socks that brighten up school days."
+  },
+  {
+    "name": "Cotton T-Shirt",
+    "price": 1200,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "A soft everyday tee in a bright colour."
+  },
+  {
+    "name": "Simple Belt",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "fashion",
+    "reason": "A smart belt for jeans and trousers."
+  },
+  {
+    "name": "Kids Sunglasses",
+    "price": 500,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "fashion",
+    "reason": "Cool, lightweight shades for sunny outings."
+  },
+  {
+    "name": "Cute Hair Clips",
+    "price": 400,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "Colourful clips for everyday hairstyles."
+  },
+  {
+    "name": "Kids Bracelet Kit",
+    "price": 600,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "girl",
+    "interest": "fashion",
+    "reason": "A fun jewellery-making kit for little designers."
+  },
+  {
+    "name": "Kids Sandals",
+    "price": 900,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "boy",
+    "interest": "fashion",
+    "reason": "Comfortable sandals for summer days."
+  },
+  {
+    "name": "Wireless Earbuds",
+    "price": 2800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Untangled music and calls on the go."
+  },
+  {
+    "name": "Power Bank 10,000mAh",
+    "price": 2500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Extra battery for long days away from home."
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "price": 3200,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Loud, clear sound for rooms and picnics."
+  },
+  {
+    "name": "Selfie Stick Tripod",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Steady photos and videos for social media."
+  },
+  {
+    "name": "LED Desk Lamp",
+    "price": 1400,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Bright, eye-friendly light for homework."
+  },
+  {
+    "name": "Phone Case",
+    "price": 700,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Protects the phone from everyday bumps."
+  },
+  {
+    "name": "Kids Smart Watch",
+    "price": 1800,
+    "minAge": 4,
+    "maxAge": 10,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A fun first watch with games and a camera."
+  },
+  {
+    "name": "Smartwatch",
+    "price": 5500,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Fitness tracking and notifications on the wrist."
+  },
+  {
+    "name": "USB Flash Drive 64GB",
+    "price": 1000,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gadgets",
+    "reason": "Plenty of space for school projects and files."
+  },
+  {
+    "name": "Cute PopSocket Set",
+    "price": 400,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "gadgets",
+    "reason": "Cute grips that make phones easier to hold."
+  },
+  {
+    "name": "Mini Bluetooth Speaker",
+    "price": 1200,
+    "minAge": 4,
+    "maxAge": 10,
+    "gender": "girl",
+    "interest": "gadgets",
+    "reason": "A small speaker for a bedside table."
+  },
+  {
+    "name": "Adjustable Phone Stand",
+    "price": 500,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Hands-free video calls and watching."
+  },
+  {
+    "name": "Kids Camera Toy",
+    "price": 1500,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A chunky toy camera for budding photographers."
+  },
+  {
+    "name": "Mini Robot Toy",
+    "price": 1200,
+    "minAge": 3,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A light-up robot for fun pretend play."
+  },
+  {
+    "name": "Sketchbook Set",
+    "price": 900,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Thick paper and pencils for daily drawing."
+  },
+  {
+    "name": "Watercolor Paint Set",
+    "price": 1100,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Bright colours for painting and school projects."
+  },
+  {
+    "name": "Paint Brush Set",
+    "price": 800,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Different brush sizes for fine and bold strokes."
+  },
+  {
+    "name": "Poster Color Set",
+    "price": 1000,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "art",
+    "reason": "Bold colours for posters and art class."
+  },
+  {
+    "name": "Kids Coloring Book & Crayons",
+    "price": 600,
+    "minAge": 3,
+    "maxAge": 9,
+    "gender": "any",
+    "interest": "art",
+    "reason": "A fun first colouring set for little artists."
+  },
+  {
+    "name": "Clay Modelling Set",
+    "price": 900,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Soft clay for making shapes and figures."
+  },
+  {
+    "name": "Acrylic Paint Tubes",
+    "price": 1500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Rich colours for canvas and craft work."
+  },
+  {
+    "name": "Calligraphy Kit",
+    "price": 1400,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Pens and guides for neat hand lettering."
+  },
+  {
+    "name": "Drawing Tablet",
+    "price": 6500,
+    "minAge": 14,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Digital drawing for sketches and designs."
+  },
+  {
+    "name": "Artist Apron",
+    "price": 700,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "art",
+    "reason": "Keeps paint off clothes during art sessions."
+  },
+  {
+    "name": "Cute Sticker Art Kit",
+    "price": 500,
+    "minAge": 4,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "art",
+    "reason": "Stickers and gems for decorating journals."
+  },
+  {
+    "name": "Origami Paper Kit",
+    "price": 450,
+    "minAge": 5,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "art",
+    "reason": "Colourful paper for folding fun shapes."
+  },
+  {
+    "name": "Finger Painting Set",
+    "price": 600,
+    "minAge": 2,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Washable paints for messy, creative fun."
+  },
+  {
+    "name": "Kids Art Smock",
+    "price": 700,
+    "minAge": 2,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Keeps clothes clean during painting sessions."
+  },
+  {
+    "name": "Jumbo Crayons",
+    "price": 400,
+    "minAge": 2,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Chunky crayons that are easy for small hands."
+  },
+  {
+    "name": "Play Dough Set",
+    "price": 800,
+    "minAge": 2,
+    "maxAge": 8,
+    "gender": "any",
+    "interest": "art",
+    "reason": "Soft dough and tools for shaping fun."
+  },
+  {
+    "name": "Football (Size 4)",
+    "price": 1800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "football",
+    "reason": "A durable match ball for street and school games."
+  },
+  {
+    "name": "Football Boots",
+    "price": 2900,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "football",
+    "reason": "Light boots with good grip for grassy grounds."
+  },
+  {
+    "name": "Football Jersey",
+    "price": 1500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "football",
+    "reason": "A breathable jersey in your favourite club colours."
+  },
+  {
+    "name": "Goalkeeper Gloves",
+    "price": 1200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "football",
+    "reason": "Extra grip for saving shots in the goal."
+  },
+  {
+    "name": "Football Pump",
+    "price": 500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "football",
+    "reason": "Keeps every ball ready for kick-off."
+  },
+  {
+    "name": "Pink Football",
+    "price": 1600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "football",
+    "reason": "A bright football for girls who love the game."
+  },
+  {
+    "name": "Football Shin Guards",
+    "price": 700,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "football",
+    "reason": "Protects the legs during tackles and practice."
+  },
+  {
+    "name": "Skipping Rope",
+    "price": 600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gym and fitness",
+    "reason": "A simple cardio warm-up for any fitness level."
+  },
+  {
+    "name": "Resistance Bands Set",
+    "price": 1500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gym and fitness",
+    "reason": "Stretchy bands for home workouts and stretching."
+  },
+  {
+    "name": "Steel Water Bottle",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gym and fitness",
+    "reason": "Keeps water cold through a full workout."
+  },
+  {
+    "name": "Gym Gloves",
+    "price": 800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gym and fitness",
+    "reason": "Better grip for lifting weights safely."
+  },
+  {
+    "name": "Yoga Mat",
+    "price": 1800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "gym and fitness",
+    "reason": "A soft, non-slip mat for yoga and floor exercises."
+  },
+  {
+    "name": "Fitness Tracker Band",
+    "price": 2800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gym and fitness",
+    "reason": "Counts steps and tracks daily activity."
+  },
+  {
+    "name": "Dumbbell Pair (2kg)",
+    "price": 2200,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gym and fitness",
+    "reason": "Small weights for simple home strength training."
+  },
+  {
+    "name": "Cute Gym Bag",
+    "price": 1600,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "gym and fitness",
+    "reason": "A roomy bag for gym clothes and shoes."
+  },
+  {
+    "name": "Gym Towel",
+    "price": 500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gym and fitness",
+    "reason": "A soft towel for workouts and outdoor training."
+  },
+  {
+    "name": "Badminton Racket Pair",
+    "price": 2200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "badminton",
+    "reason": "Two lightweight rackets for friendly matches."
+  },
+  {
+    "name": "Shuttlecock Pack (6)",
+    "price": 600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "badminton",
+    "reason": "Feather shuttles for practice and garden games."
+  },
+  {
+    "name": "Badminton Net Set",
+    "price": 2800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "badminton",
+    "reason": "A portable net for setting up a quick court."
+  },
+  {
+    "name": "Sports Water Bottle",
+    "price": 700,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "badminton",
+    "reason": "Keeps players hydrated between games."
+  },
+  {
+    "name": "Badminton Grip Tape",
+    "price": 400,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "badminton",
+    "reason": "A fresh, comfortable grip for a favourite racket."
+  },
+  {
+    "name": "Pink Badminton Racket",
+    "price": 1600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "badminton",
+    "reason": "A light racket with a bright pink finish."
+  },
+  {
+    "name": "Badminton Kit Bag",
+    "price": 1800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "badminton",
+    "reason": "Carries rackets, shuttles and a water bottle."
+  },
+  {
+    "name": "Smart LED Bulb",
+    "price": 1200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A colour-changing light controlled from a phone."
+  },
+  {
+    "name": "USB-C Fast Charger",
+    "price": 1800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Quick charging for phones and tablets."
+  },
+  {
+    "name": "Wireless Mouse",
+    "price": 1500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A tidy, cable-free mouse for study or work."
+  },
+  {
+    "name": "Phone Ring Holder",
+    "price": 400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "A handy grip and stand for any phone."
+  },
+  {
+    "name": "Bluetooth Selfie Remote",
+    "price": 500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "gadgets",
+    "reason": "Take group photos without running back to the phone."
+  },
+  {
+    "name": "Smart Watch Strap",
+    "price": 800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "gadgets",
+    "reason": "A comfy, colourful strap for a smartwatch."
+  },
+  {
+    "name": "Power Bank Pouch",
+    "price": 600,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "gadgets",
+    "reason": "Keeps a power bank and cables together."
+  },
+  {
+    "name": "Coding Puzzle Book",
+    "price": 900,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "Fun logic puzzles that teach basic coding ideas."
+  },
+  {
+    "name": "Scratch Coding Cards",
+    "price": 1200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "Step-by-step cards for making simple games."
+  },
+  {
+    "name": "Mini Robot Coding Kit",
+    "price": 4500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "A beginner robot that follows simple commands."
+  },
+  {
+    "name": "Python for Beginners Book",
+    "price": 1400,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "Easy lessons and examples for first-time coders."
+  },
+  {
+    "name": "Coding Sticker Pack",
+    "price": 400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "Laptop stickers for future programmers."
+  },
+  {
+    "name": "Code-Themed Notebook",
+    "price": 600,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "coding",
+    "reason": "A graph notebook for plans and algorithms."
+  },
+  {
+    "name": "Cute Coding Mug",
+    "price": 700,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "coding",
+    "reason": "A fun mug for long study sessions."
+  },
+  {
+    "name": "Coding Board Game",
+    "price": 1600,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "coding",
+    "reason": "Learn programming logic through a fun board game."
+  },
+  {
+    "name": "Wired Earphones",
+    "price": 800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "Clear sound for music, videos and online classes."
+  },
+  {
+    "name": "Ukulele",
+    "price": 2800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "A small, easy first instrument for beginners."
+  },
+  {
+    "name": "Music Notebook (Staff Paper)",
+    "price": 500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "Blank music sheets for writing songs."
+  },
+  {
+    "name": "Guitar Picks Pack",
+    "price": 400,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "Spare picks for guitar practice."
+  },
+  {
+    "name": "Karaoke Microphone",
+    "price": 2200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "Sing along with friends at home."
+  },
+  {
+    "name": "Harmonica",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "music",
+    "reason": "A pocket instrument that is easy to carry."
+  },
+  {
+    "name": "Pink Wireless Headphones",
+    "price": 2500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "music",
+    "reason": "Soft headphones with a fun pink colour."
+  },
+  {
+    "name": "Mini Keyboard Piano",
+    "price": 3500,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "music",
+    "reason": "A small keyboard for learning melodies."
+  },
+  {
+    "name": "Photo Album",
+    "price": 900,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "A nice place to keep printed memories."
+  },
+  {
+    "name": "Phone Camera Lens Kit",
+    "price": 1800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "Clip-on lenses for wider and closer phone photos."
+  },
+  {
+    "name": "Mini Tripod",
+    "price": 1200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "Steady shots for videos and family photos."
+  },
+  {
+    "name": "Photography Book",
+    "price": 1500,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "Simple tips for better lighting and framing."
+  },
+  {
+    "name": "Photo Frame Set",
+    "price": 700,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "Frames for displaying favourite pictures."
+  },
+  {
+    "name": "Camera Charm Keychain",
+    "price": 400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "photography",
+    "reason": "A cute camera charm for a bag or keys."
+  },
+  {
+    "name": "Instant Photo Album",
+    "price": 1000,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "photography",
+    "reason": "A pocket album for instant camera prints."
+  },
+  {
+    "name": "Kids Camera",
+    "price": 3200,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "photography",
+    "reason": "A sturdy first camera for young photographers."
+  },
+  {
+    "name": "Hardcover Journal",
+    "price": 900,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "A sturdy journal for daily writing."
+  },
+  {
+    "name": "Gel Pen Set",
+    "price": 600,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "Smooth pens in lots of fun colours."
+  },
+  {
+    "name": "Story Writing Prompts Book",
+    "price": 1100,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "Creative prompts to beat writer's block."
+  },
+  {
+    "name": "Washi Tape Set",
+    "price": 500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "Colourful tape for decorating journals."
+  },
+  {
+    "name": "Fountain Pen",
+    "price": 1800,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "writing",
+    "reason": "A classic pen for smooth, neat writing."
+  },
+  {
+    "name": "Cute Notebook Set",
+    "price": 800,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "writing",
+    "reason": "Pretty notebooks for notes and stories."
+  },
+  {
+    "name": "Desk Organiser",
+    "price": 1400,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "Keeps pens, clips and notes tidy."
+  },
+  {
+    "name": "Bookmark Set",
+    "price": 300,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "writing",
+    "reason": "Colourful bookmarks for books and journals."
+  },
+  {
+    "name": "Travel Neck Pillow",
+    "price": 1200,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "Makes long bus and car journeys more comfy."
+  },
+  {
+    "name": "Passport Cover",
+    "price": 700,
+    "minAge": 12,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "Keeps a passport and tickets safe."
+  },
+  {
+    "name": "Travel Bottle Set",
+    "price": 900,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "Small refillable bottles for trips."
+  },
+  {
+    "name": "Foldable Duffel Bag",
+    "price": 2200,
+    "minAge": 10,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "A spare bag for weekend trips."
+  },
+  {
+    "name": "Travel Journal",
+    "price": 800,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "A place to record places and memories."
+  },
+  {
+    "name": "Cute Eye Mask",
+    "price": 500,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "girl",
+    "interest": "travel",
+    "reason": "A soft mask for sleeping on the way."
+  },
+  {
+    "name": "Travel Organiser Pouch",
+    "price": 1000,
+    "minAge": 8,
+    "maxAge": 99,
+    "gender": "boy",
+    "interest": "travel",
+    "reason": "Keeps chargers and documents in order."
+  },
+  {
+    "name": "Luggage Tag Set",
+    "price": 400,
+    "minAge": 6,
+    "maxAge": 99,
+    "gender": "any",
+    "interest": "travel",
+    "reason": "Bright tags to spot a bag quickly."
+  }
+]

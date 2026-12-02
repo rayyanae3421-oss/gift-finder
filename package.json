@@ -1,0 +1,12 @@
+{
+  "name": "gift-finder",
+  "version": "1.0.0",
+  "description": "A simple Gift Finder web app built with Node.js, Express and plain HTML/CSS/JS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
