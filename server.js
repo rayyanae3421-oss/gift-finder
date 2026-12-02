@@ -103,8 +103,14 @@ app.use("/api", (req, res) => {
   res.status(404).json({ message: "API route not found." });
 });
 
-// Start the server.
+// Start the server only when this file is run directly (node server.js).
+// Vercel imports the app above instead of starting a server.
 // 0.0.0.0 lets hosting services like Render reach the app.
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`Gift Finder is running at http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Gift Finder is running at http://localhost:${PORT}`);
+  });
+}
+
+// Vercel uses this exported app to handle requests.
+module.exports = app;
