@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Find gift ideas that fit the person's age, gender, interests and your budget in PKR."
+    />
+    <title>Gift Finder</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- Header -->
+      <header class="hero">
+        <div class="hero-icon" aria-hidden="true">🎁</div>
+        <h1>Gift Finder</h1>
+        <p>
+          Tell us a little about the person and we'll find gift ideas that fit
+          your budget.
+        </p>
+      </header>
+
+      <main>
+        <!-- Search form -->
+        <section class="form-card" aria-labelledby="form-title">
+          <h2 id="form-title">Find the perfect gift</h2>
+
+          <form id="gift-form">
+            <div class="field-grid">
+              <div class="field">
+                <label for="age">Age</label>
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  min="1"
+                  max="100"
+                  placeholder="e.g. 10"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender">
+                  <option value="any" selected>Any</option>
+                  <option value="boy">Boy</option>
+                  <option value="girl">Girl</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="budget">Budget (PKR)</label>
+                <!-- step="1" allows any whole number (100, 500, 1000, ...). -->
+                <input
+                  type="number"
+                  id="budget"
+                  name="budget"
+                  min="1"
+                  step="1"
+                  placeholder="e.g. 3000"
+                  required
+                />
+                <span class="hint">Prices are in Pakistani Rupees.</span>
+              </div>
+
+              <div class="field">
+                <label for="interest">Interest</label>
+                <select id="interest" name="interest" required>
+                  <option value="" disabled selected>Choose an interest</option>
+
+                  <!-- Each optgroup keeps related interests together. -->
+                  <optgroup label="Sports">
+                    <option value="cricket">Cricket</option>
+                    <option value="football">Football</option>
+                    <option value="gym and fitness">Gym &amp; Fitness</option>
+                    <option value="badminton">Badminton</option>
+                  </optgroup>
+
+                  <optgroup label="Tech">
+                    <option value="gaming">Gaming</option>
+                    <option value="gadgets">Gadgets</option>
+                    <option value="coding">Coding</option>
+                  </optgroup>
+
+                  <optgroup label="Creative">
+                    <option value="art">Art</option>
+                    <option value="music">Music</option>
+                    <option value="photography">Photography</option>
+                    <option value="writing">Writing</option>
+                  </optgroup>
+
+                  <optgroup label="Lifestyle">
+                    <option value="fashion">Fashion</option>
+                    <option value="cooking">Cooking</option>
+                    <option value="travel">Travel</option>
+                    <option value="books">Books</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" id="find-btn">Find Gifts</button>
+
+            <!-- Error message for bad input or a network problem -->
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+          </form>
+        </section>
+
+        <!-- Results -->
+        <section id="results" class="results" aria-live="polite" hidden>
+          <div class="results-head">
+            <h2 id="results-title">Gift ideas</h2>
+            <p id="results-count" class="results-count"></p>
+          </div>
+
+          <!-- Friendly message when no gift matches -->
+          <p id="message" class="message" hidden>
+            No gifts found — try a higher budget or a different interest.
+          </p>
+
+          <div id="gift-grid" class="gift-grid"></div>
+        </section>
+
+        <!-- Small hint shown before the first search -->
+        <p id="start-hint" class="start-hint">
+          Fill in the form above to see gift ideas. 🎈
+        </p>
+      </main>
+
+      <footer>
+        <p>Made for a Node.js assignment · Prices are approximate and in PKR.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
